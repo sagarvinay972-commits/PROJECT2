@@ -1,0 +1,11 @@
+,Order_ID,Customer,City,Product,Category,Quantity,Price,Order_Date,Total_Amount,RANK
+0,1001,Amit,Delhi,Laptop,Electronics,1,60000,2024-01-05,60000,5.0
+1,1002,Neha,Mumbai,Mobile,Electronics,2,20000,2024-01-06,40000,7.0
+2,1003,Ravi,Delhi,Mobile,Electronics,1,20000,2024-01-06,20000,9.0
+3,1004,Amit,Delhi,Tablet,Electronics,3,30000,2024-01-07,90000,1.0
+4,1005,Pooja,Pune,Laptop,Electronics,1,65000,2024-01-10,65000,3.0
+5,1006,Neha,Mumbai,Tablet,Electronics,2,28000,2024-01-12,56000,6.0
+6,1007,Ravi,Delhi,Laptop,Electronics,1,62000,2024-01-15,62000,4.0
+7,1008,Karan,Pune,Mobile,Electronics,4,22000,2024-01-18,88000,2.0
+8,1009,Pooja,Pune,Tablet,Electronics,2,30000,2024-01-20,60000,5.0
+9,1010,Amit,Delhi,Mobile,Electronics,1,21000,2024-01-25,21000,8.0
